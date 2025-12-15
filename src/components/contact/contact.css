@@ -1,0 +1,109 @@
+.contact{
+    display:flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 80px;
+   
+    margin: 80px 170px;
+}
+.contact-title{
+    position: relative;
+}
+.contact-title h1{
+    padding: 0px 20px;
+    font-size: 50px;
+    font-weight: 600;
+}
+.contact-title img{
+    position: absolute;
+    top: 20px;
+    width: 150px;
+    left: 20px;
+    bottom: 0;
+    z-index: -1;
+    
+}
+.contact-section{
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    justify-content: space-between;
+    margin-bottom: 80px;
+    padding: 20px 20px;
+
+}
+.contact-details{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 30%;
+    
+}
+.contact-details img{
+    width: 20px;
+}
+.contact-details h2{
+    font-size: 32px;
+    font-weight: 800;
+    background: linear-gradient(267deg, #da7c25 0.36%, #b923e1 102.06%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+.contact-details p{
+    font-size: 18px;
+    font-weight: 500;
+
+}
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 60%;
+
+}
+.contact-form h2{
+    font-size: 32px;
+    font-weight: 800;
+    background: linear-gradient(267deg, #da7c25 0.36%, #b923e1 102.06%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+.contact-form-element{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.contact-form-element label{
+    font-size: 18px;
+    font-weight: 500;
+}
+.contact-form-element input, .contact-form-element textarea{
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    resize: vertical;
+    background-color: transparent;
+}
+.contact-form-element input:focus, .contact-form-element textarea:focus{
+    border-color: #b923e1;
+    outline: none;
+}
+.contact-form button{
+    
+    padding: 15px;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    background: linear-gradient(267deg, #da7c25 0.36%, #b923e1 102.06%);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+}
+.contact-form button:hover{
+    background-color: #9a1abf;
+}
